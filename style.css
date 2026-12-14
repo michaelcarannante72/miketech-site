@@ -1,0 +1,24 @@
+:root{--bg:#F7F5F0;--ink:#16181c;--accent:#1F4E79;--muted:#5a606a;--line:#e3dfd5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.2;margin:0 0 .5em}
+.hero{padding:88px 0 56px;border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--accent);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin:0 0 12px}
+h1{font-size:clamp(2.4rem,8vw,4rem);margin-bottom:.25em}
+.lead{font-size:1.25rem;color:var(--muted);max-width:34em}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 20px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;border:1.5px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.sig{color:var(--muted);font-size:.9rem;margin:0}
+section{padding:44px 0 8px}h2{font-size:1.7rem;padding-bottom:.3em;border-bottom:2px solid var(--accent);display:inline-block}
+.pill{display:inline-block;margin:4px 6px 0 0;padding:3px 12px;border-radius:999px;background:#e5edf5;color:var(--accent);font-size:.85rem;font-weight:600}
+.built{margin-top:18px}
+.grid,.grid3{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.card,.box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;color:inherit;text-decoration:none;display:block}
+.card{transition:transform .15s,border-color .15s}.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card h3,.box h3{font-size:1.1rem;margin-bottom:.3em}.card p,.box p{margin:0 0 8px;color:var(--muted);font-size:.95rem}
+.tag{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.url{font-size:.82rem;color:var(--accent);word-break:break-all}
+.proof{padding-left:20px}a{color:var(--accent)}
+footer{margin-top:56px;padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}footer p{margin:2px 0}
