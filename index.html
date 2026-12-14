@@ -6,8 +6,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css"></head>
 <body>
-<header class="hero"><div class="wrap">
-<p class="eyebrow">miketech.site</p>
+<header class="hero term-hero"><div class="wrap">
+<div class="term" role="img" aria-label="Terminal window reading: Fix it. Build it. In New York.">
+<div class="term-bar" aria-hidden="true"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="term-title">miketech.site — zsh</span></div>
+<div class="term-body" aria-hidden="true">
+<div class="term-logo"><span class="m">m</span><span class="cursor logo-cursor"></span></div>
+<div class="term-line"><span class="prompt">$</span> <span id="typed">Fix it. Build it. In New York.</span><span class="cursor"></span></div>
+</div></div>
 <h1>Michael Carannante</h1>
 <p class="lead">Maryland native, vibe coder, and map storyteller, building things one project at a time.</p>
 <div class="btns"><a class="btn primary" href="#work">See my work ↓</a><a class="btn" href="#contact">Get in touch</a></div>
@@ -38,4 +43,17 @@
 <section id="contact"><h2>Contact</h2><p>Want to work together, or just say hi? Find me on <a href="https://www.linkedin.com/in/mcarannante" target="_blank" rel="noopener">LinkedIn</a> or <a href="https://github.com/michaelcarannante72" target="_blank" rel="noopener">GitHub</a>.</p></section>
 </main>
 <footer><div class="wrap"><p>Michael Carannante · Vibe coder &amp; map storyteller · miketech.site</p><p>© 2026 Michael Carannante · Maryland → D.C. → New York City</p></div></footer>
+
+<script>
+(function(){
+  var el=document.getElementById('typed'); if(!el) return;
+  var text='Fix it. Build it. In New York.';
+  var reduce=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){ el.textContent=text; return; }
+  el.textContent='';
+  var i=0;
+  function tick(){ if(i<=text.length){ el.textContent=text.slice(0,i); i++; setTimeout(tick, 70+Math.random()*60); } }
+  setTimeout(tick, 900);
+})();
+</script>
 </body></html>

@@ -22,3 +22,27 @@ section{padding:44px 0 8px}h2{font-size:1.7rem;padding-bottom:.3em;border-bottom
 .url{font-size:.82rem;color:var(--accent);word-break:break-all}
 .proof{padding-left:20px}a{color:var(--accent)}
 footer{margin-top:56px;padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}footer p{margin:2px 0}
+
+/* Retro terminal hero */
+.term-hero{background:#05080f;border-bottom:0;padding:48px 0 44px;color:#d7e3f4}
+.term{position:relative;overflow:hidden;border:2px solid #2b5f96;border-radius:16px;background:#070c16;box-shadow:0 0 0 1px rgba(90,160,230,.25),0 0 40px rgba(90,160,230,.18);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+.term::after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);z-index:2}
+.term-bar{position:relative;display:flex;align-items:center;gap:10px;padding:12px 18px;background:#0d1626;border-bottom:1px solid #16243a}
+.dot{width:16px;height:16px;border-radius:50%;display:inline-block}
+.dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+.term-title{position:absolute;left:0;right:0;text-align:center;color:#7f9cc4;font-weight:600;font-size:clamp(.8rem,2.2vw,1.15rem);letter-spacing:.02em;pointer-events:none}
+.term-body{padding:clamp(28px,7vw,80px) clamp(18px,7vw,80px) clamp(28px,6vw,64px);min-height:clamp(260px,42vw,480px);display:flex;flex-direction:column;justify-content:space-between}
+.term-logo{display:flex;align-items:flex-end;gap:14px}
+.m{font-size:clamp(4.5rem,17vw,11rem);font-weight:800;line-height:.85;color:#5AA0E6;text-shadow:0 0 18px rgba(90,160,230,.55),0 0 40px rgba(31,78,121,.6)}
+.cursor{display:inline-block;width:.62em;height:.16em;background:#5AA0E6;box-shadow:0 0 10px rgba(90,160,230,.7);margin-left:.15em;vertical-align:baseline;animation:blink 1.06s steps(1) infinite}
+.logo-cursor{width:clamp(2.2rem,7vw,4.6rem);height:clamp(.5rem,1.6vw,1rem);margin-bottom:.15em}
+.term-line{font-size:clamp(1rem,4.2vw,2.6rem);font-weight:700;color:#e6edf7;white-space:nowrap;overflow:hidden;margin-top:clamp(24px,5vw,56px)}
+.term-line .cursor{height:.12em;width:.55em}
+.prompt{color:#3f86cf}
+@keyframes blink{50%{opacity:0}}
+.term-hero h1{margin-top:40px;color:#f2f5fa}
+.term-hero .lead,.term-hero .sig{color:#a9b8cc}
+.term-hero .btn{border-color:#5AA0E6;color:#9cc6f2}
+.term-hero .btn.primary{background:#1F4E79;border-color:#5AA0E6;color:#fff}
+@media (max-width:480px){.term-bar{padding:9px 12px}.dot{width:11px;height:11px;gap:6px}.term-line{white-space:normal}}
+@media (prefers-reduced-motion:reduce){.cursor{animation:none;opacity:1}html{scroll-behavior:auto}}
